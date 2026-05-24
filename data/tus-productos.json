@@ -1,0 +1,177 @@
+[
+  {
+    "id": 3001,
+    "nombre": "Coca-Cola Original Gaseosa Botella 3L",
+    "precio": 11.50,
+    "imagen": "https://iokdiazmwfcogpwxcdna.supabase.co/storage/v1/object/public/cuervo/coca-cola3l.png",
+    "promo": ""
+  },
+  {
+    "id": 3002,
+    "nombre": "Lay's Clásicas Papas Fritas Bolsa 150g",
+    "precio": 7.50,
+    "imagen": "https://iokdiazmwfcogpwxcdna.supabase.co/storage/v1/object/public/cuervo/lays150.png",
+    "promo": ""
+  },
+  {
+    "id": 3003,
+    "nombre": "Costa Galletas Obsesión Chocolate Paquete 150g",
+    "precio": 4.20,
+    "imagen": "https://iokdiazmwfcogpwxcdna.supabase.co/storage/v1/object/public/cuervo/obsesion150.png",
+    "promo": ""
+  },
+  {
+    "id": 3004,
+    "nombre": "Coca-Cola Sin Azúcar Gaseosa Botella 1.5L",
+    "precio": 6.20,
+    "imagen": "https://iokdiazmwfcogpwxcdna.supabase.co/storage/v1/object/public/cuervo/coca-zero.1.5l.png",
+    "promo": ""
+  },
+  {
+    "id": 3005,
+    "nombre": "Lay's Ondas Sabor Crema y Cebolla Bolsa 85g",
+    "precio": 7.80,
+    "imagen": "https://iokdiazmwfcogpwxcdna.supabase.co/storage/v1/object/public/cuervo/lay_crema_cebolla_85gr.png",
+    "promo": ""
+  },
+  {
+    "id": 3006,
+    "nombre": "Costa Galletas Chocman Unidad 40g",
+    "precio": 1.50,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3007,
+    "nombre": "Coca-Cola Original Gaseosa Lata 355ml",
+    "precio": 2.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3008,
+    "nombre": "Lay's Al Hilo Papas Fritas Bolsa 100g",
+    "precio": 4.50,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3009,
+    "nombre": "Costa Galletas Frac Vainilla Paquete 130g",
+    "precio": 3.10,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3010,
+    "nombre": "Coca-Cola Original Gaseosa Botella 500ml",
+    "precio": 2.50,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3011,
+    "nombre": "Lay's Sabor Pollo a la Brasa Bolsa 150g",
+    "precio": 7.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3012,
+    "nombre": "Costa Wafers Sabor Frutilla Paquete 120g",
+    "precio": 2.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3013,
+    "nombre": "Coca-Cola Sin Azúcar Gaseosa Botella 3L",
+    "precio": 11.00,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3014,
+    "nombre": "Lay's Clásicas Papas Fritas Bolsa Familiar 250g",
+    "precio": 11.20,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3015,
+    "nombre": "Costa Galletas Nik Vainilla Paquete Multi 6un",
+    "precio": 4.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3016,
+    "nombre": "Coca-Cola Original Gaseosa Botella 2.25L",
+    "precio": 8.90,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3017,
+    "nombre": "Lay's Ondas Picantes Bolsa 150g",
+    "precio": 7.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3018,
+    "nombre": "Costa Chocolates Vizzio Almendras Caja 120g",
+    "precio": 9.50,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3019,
+    "nombre": "Coca-Cola Sin Azúcar Gaseosa Lata 355ml",
+    "precio": 2.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3020,
+    "nombre": "Lay's Al Hilo Papas Fritas Bolsa Familiar 220g",
+    "precio": 8.50,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3021,
+    "nombre": "Costa Galletas Frac Chocolate Paquete 130g",
+    "precio": 3.10,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3022,
+    "nombre": "Coca-Cola Original Gaseosa Botella Retornable 2L",
+    "precio": 6.00,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3023,
+    "nombre": "Lay's Sabor Queso Bolsa 150g",
+    "precio": 7.80,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3024,
+    "nombre": "Costa Galletas Obsesión Rellenas Mini Bolsa 80g",
+    "precio": 2.50,
+    "imagen": "",
+    "promo": ""
+  },
+  {
+    "id": 3025,
+    "nombre": "Coca-Cola Light Gaseosa Botella 1.5L",
+    "precio": 6.50,
+    "imagen": "",
+    "promo": ""
+  }
+]

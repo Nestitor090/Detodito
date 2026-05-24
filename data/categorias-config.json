@@ -1,0 +1,60 @@
+{
+  "gaseosas": {
+    "filtros": ["marca", "presentacion", "sabor", "precio", "stock"],
+    "opciones": {
+      "marca": ["Coca Cola", "Inca Kola", "Pepsi", "Fanta", "Sprite"],
+      "presentacion": ["500 ml", "1.5 Litros", "3 Litros", "Pack x6", "Pack x12", "Lata"],
+      "sabor": ["Original", "Zero", "Naranja", "Roja", "Berry", "Grape"]
+    }
+  },
+  "galletas": {
+    "filtros": ["marca", "tipo", "peso", "sabor", "precio", "stock"],
+    "opciones": {
+      "marca": ["Oreo", "Costa", "Ritz", "Morochas", "Pozuelo", "Nestlé"],
+      "tipo": ["Rellenas", "Dulces", "Saladas", "Integrales", "Rellenas de crema"],
+      "peso": ["100g", "130g", "155g", "200g", "250g"],
+      "sabor": ["Vainilla", "Chocolate", "Fresa", "Mantequilla", "Limón"]
+    }
+  },
+  "aguas": {
+    "filtros": ["marca", "presentacion", "tipo", "precio", "stock"],
+    "opciones": {
+      "marca": ["San Mateo", "Cristal", "San Luis", "Cielo"],
+      "presentacion": ["500 ml", "1 Litro", "2 Litros", "Botellón 20L"],
+      "tipo": ["Natural", "Saborizada", "Mineral", "Gasificada"]
+    }
+  },
+  "snacks": {
+    "filtros": ["marca", "tipo", "peso", "sabor", "precio", "stock"],
+    "opciones": {
+      "marca": ["Lays", "Doritos", "Cheetos", "Pop", "Papas Fritas"],
+      "tipo": ["Papas fritas", "Tortillas", "Palomitas", "Mixtos", "Maní"],
+      "peso": ["50g", "85g", "150g", "200g", "240g"],
+      "sabor": ["Clásico", "Crema y Cebolla", "Picante", "Queso", "Pollo a la brasa"]
+    }
+  },
+  "dulces": {
+    "filtros": ["marca", "tipo", "peso", "precio", "stock"],
+    "opciones": {
+      "marca": ["Arcor", "Nestlé", "M&M's", "Snickers", "Ambrosoli"],
+      "tipo": ["Chocolates", "Caramelos", "Gomitas", "Turrones", "Bombones"],
+      "peso": ["100g", "150g", "200g", "250g", "500g"]
+    }
+  },
+  "cervezas": {
+    "filtros": ["marca", "presentacion", "tipo", "precio", "stock"],
+    "opciones": {
+      "marca": ["Cristal", "Pilsen", "Cusqueña", "Heineken", "Budweiser"],
+      "presentacion": ["Lata 355ml", "Botella 500ml", "Botella 650ml", "Pack x6", "Pack x12"],
+      "tipo": ["Lager", "Pilsner", "Ale", "Stout", "Sin alcohol"]
+    }
+  },
+  "abarrotes": {
+    "filtros": ["marca", "tipo", "peso", "precio", "stock"],
+    "opciones": {
+      "marca": ["D'onofrio", "Nestlé", "Maggi", "Alacena", "Doña Pepa"],
+      "tipo": ["Arroz", "Azúcar", "Aceite", "Fideos", "Conservas"],
+      "peso": ["500g", "1kg", "2kg", "5kg"]
+    }
+  }
+}

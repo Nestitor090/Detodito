@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimarket Detodito</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+
+  <nav class="navbar sticky-top custom-nav p-2">
+  <div class="container-fluid container-nav-wrapper">
+    
+    <div class="nav-main-row">
+      <button class="btn text-white border-0 p-1 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+        <i class="fa-solid fa-bars fs-3"></i>
+      </button>
+
+      <a class="navbar-brand m-0 p-0" href="#">
+        <img src="img/detodito.png" alt="Logo" class="brand-logo">
+      </a>
+
+      <!-- Carrito MÓVIL mejorado -->
+      <a href="#carrito" class="cart-icon-link d-lg-none" id="cart-nav-link-mobile">
+        <div class="cart-icon-wrapper">
+          <i class="fa-solid fa-cart-shopping cart-icon"></i>
+          <span class="cart-badge" id="cart-badge-mobile">0</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Buscador -->
+    <form class="nav-search-form" id="form-busqueda">
+      <div class="search-wrapper">
+        <input class="form-control" type="search" placeholder="Buscar productos..." id="input-busqueda" autocomplete="off">
+        <button class="btn search-btn" type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <div class="search-results" id="search-results" style="display: none;">
+          <div class="search-results-header">
+            <span>SUGERENCIAS</span>
+          </div>
+          <div class="search-results-container"></div>
+          <div class="search-results-footer" id="search-results-footer" style="display: none;">
+            <a href="#" id="ver-todos-resultados">Ver todos los productos</a>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <!-- Carrito DESKTOP mejorado -->
+    <div class="d-none d-lg-flex align-items-center gap-3 ms-auto">
+      <a href="encuentranos.html" class="nav-pc-link">Encuéntranos</a>
+      <span class="nav-divider">|</span>
+      <a href="contactanos.html" class="nav-pc-link">Contáctanos</a>
+      <span class="nav-divider">|</span>
+      <a href="#carrito" class="cart-icon-link" id="cart-nav-link">
+        <div class="cart-icon-wrapper">
+          <i class="fa-solid fa-cart-shopping cart-icon"></i>
+          <span class="cart-badge" id="cart-badge-nav">0</span>
+        </div>
+        
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="menuLateral" style="width: 280px;">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title fw-bold text-uppercase">Menú</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body p-0">
+    <ul class="list-group list-group-flush custom-menu-list">
+      <li class="list-group-item">
+        <a href="encuentranos.html"><i class="fa-solid fa-location-dot me-3"></i>ENCUÉNTRANOS</a>
+        <i class="fa-solid fa-chevron-right arrow-icon"></i>
+      </li>
+      <li class="list-group-item">
+        <a href="contactanos.html"><i class="fa-solid fa-envelope me-3"></i>CONTÁCTANOS</a>
+        <i class="fa-solid fa-chevron-right arrow-icon"></i>
+      </li>
+    </ul>
+  </div>
+</div>
+
+  <header class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="content-wrapper">
+      <h1 class="display-4 fw-bold">Tus compras al mejor precio</h1>
+      <p class="lead">Todo lo que necesitas, lo encontraras aquí</p>
+    </div>
+  </header>
+<!-- Sección completa con fondo -->
+<section class="seccion-ofertas">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fs-4 fw-bold text-dark m-0">Populares</h2>
+      <button class="btn btn-link text-decoration-none fw-bold text-primary p-0" id="btn-mostrar-todos" data-bs-toggle="modal" data-bs-target="#modalPopulares">
+        Mostrar todos <i class="fa-solid fa-chevron-right ms-1 small"></i>
+      </button>
+    </div>
+    
+    <div class="carrusel-container">
+      <!-- Flecha izquierda -->
+      <button class="flecha-carrusel flecha-izquierda" id="flecha-izquierda">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      
+      <!-- Carrusel -->
+      <div class="marquee-wrapper" id="marquee-wrapper">
+        <div class="marquee-track" id="contenedor-productos"></div>
+      </div>
+      
+      <!-- Flecha derecha -->
+      <button class="flecha-carrusel flecha-derecha" id="flecha-derecha">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Línea superior más visible -->
+<div class="separador-marcas">
+  <hr class="linea-separadora-superior">
+</div>
+
+<!-- Carrusel de Marcas -->
+<section class="seccion-marcas">
+  <div class="marcas-container">
+    <div class="marcas-wrapper">
+      <div class="marcas-track" id="contenedor-marcas">
+        <!-- Las imágenes de marcas se insertarán aquí -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Línea inferior más visible -->
+<div class="separador-marcas">
+  <hr class="linea-separadora-inferior">
+</div>
+
+<!-- Sección de Categorías -->
+<section class="seccion-categorias">
+  <div class="container">
+    <div class="categorias-header">
+      <h2 class="categorias-titulo">Categorías</h2>
+    </div>
+    
+    <div class="categorias-grid">
+      <!--  Gaseosas -->
+     <a href="categoria.html?cat=gaseosas" class="categoria-card">
+  <div class="categoria-imagen">
+    <img src="img/categorias/gaseosas.png" alt="Gaseosas" loading="lazy">
+  </div>
+  <div class="categoria-nombre">Gaseosas</div>
+</a>
+
+        <!-- Aguas  -->
+        <a href="categoria.html?cat=aguas" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/aguas.png" alt="Aguas" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Aguas</div>
+  </a>
+
+      <!-- Abarrotes -->
+      <a href="categoria.html?cat=abarrotes" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/abarrotes.png" alt="Abarrotes" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Abarrotes</div>
+  </a>
+
+      <!-- Galletas -->
+       <a href="categoria.html?cat=galletas" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/galletas.png" alt="Galletas" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Galletas</div>
+  </a>
+      
+      <!-- Snacks -->
+        <a href="categoria.html?cat=snacks" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/snacks.png" alt="Snacks" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Snacks</div>
+  </a>
+
+      
+      <!-- Dulces -->
+        <a href="categoria.html?cat=dulces" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/dulces.png" alt="Dulces" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Dulces</div>
+  </a>
+
+      
+      <!-- Cereales -->
+        <a href="categoria.html?cat=cereales" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/cereales.png" alt="Cereales" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Cereales</div>
+  </a>
+
+      
+      <!-- Cervezas -->
+        <a href="categoria.html?cat=cervezas" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/cervezas.png" alt="Cervezas" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Cervezas</div>
+  </a>
+      
+      <!-- Panetones -->
+        <a href="categoria.html?cat=panetones" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/panetones.png" alt="Panetones" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Panetones</div>
+  </a>
+
+
+      <!-- Energizantes-->
+      <a href="categoria.html?cat=energizantes" class="categoria-card">
+    <div class="categoria-imagen">
+      <img src="img/categorias/energizantes.png" alt="Energizantes" loading="lazy">
+    </div>
+    <div class="categoria-nombre">Energizantes</div>
+  </a>
+</div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Sección Sobre Nosotros -->
+<section class="seccion-sobre-nosotros">
+  <!-- Fondo SVG ondeado -->
+  <div class="ondas-fondo">
+    <svg class="ondas-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#ff5500" fill-opacity="0.05" d="M0,192L48,197.3C96,203,192,213,288,208C384,203,480,181,576,181.3C672,181,768,203,864,208C960,213,1056,203,1152,186.7C1248,171,1344,149,1392,138.7L1440,128L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+      <path fill="#ff5500" fill-opacity="0.08" d="M0,224L48,208C96,192,192,160,288,154.7C384,149,480,171,576,176C672,181,768,171,864,160C960,149,1056,139,1152,144C1248,149,1344,171,1392,181.3L1440,192L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+      <path fill="#ff5500" fill-opacity="0.12" d="M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,224C672,235,768,245,864,240C960,235,1056,213,1152,197.3C1248,181,1344,171,1392,165.3L1440,160L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+    </svg>
+  </div>
+  
+  <div class="container">
+    <div class="sobre-nosotros-content">
+      <div class="sobre-nosotros-texto">
+        <h2 class="titulo-moderno">Sobre</h2>
+        <h2 class="titulo-moderno titulo-destacado">Nosotros</h2>
+        <div class="descripcion-animada">
+          <p class="texto-principal">
+            Somos un negocio comprometido con ofrecerte los mejores productos 
+            al alcance de tu mano. Con años de experiencia en el sector, 
+            nos enorgullece brindar calidad, confianza y los mejores precios 
+            en nuestra tienda física.
+          </p>
+          <p class="texto-secundario">
+            Nuestra misión es ser tu proveedor de confianza, ofreciéndote una 
+            experiencia de compra agradable, rápida y segura. Trabajamos con 
+            las mejores marcas para garantizar tu completa satisfacción.
+          </p>
+        <div class="caracteristicas">
+  <div class="caracteristica">
+    <i class="fa-solid fa-medal"></i>
+    <span>Productos de Calidad</span>
+  </div>
+  <div class="caracteristica">
+    <i class="fa-solid fa-chart-line"></i>
+    <span>Precios Bajos</span>
+  </div>
+  <div class="caracteristica">
+    <i class="fa-solid fa-face-smile"></i>
+    <span>Clientes Felices</span>
+  </div>
+</div>
+        </div>
+      </div>
+      
+      <!-- Carrusel de imágenes -->
+      <div class="sobre-nosotros-imagen">
+        <div class="carrusel-imagenes">
+          <div class="imagenes-container">
+            <div class="imagen-slide active">
+              <img src="img/nosotros1.png" alt="Sobre Nosotros 1" class="imagen-organic">
+            </div>
+            <div class="imagen-slide">
+              <img src="img/nosotros2.png" alt="Sobre Nosotros 2" class="imagen-organic">
+            </div>
+            <div class="imagen-slide">
+              <img src="img/nosotros3.png" alt="Sobre Nosotros 3" class="imagen-organic">
+            </div>
+          </div>
+          <!-- Indicadores/dots -->
+          <div class="indicadores">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="modal fade" id="modalPopulares" tabindex="-1" aria-labelledby="modalPopularesLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable">
+    <div class="modal-content border-0">
+      <div class="modal-header bg-white border-bottom">
+        <h5 class="modal-title fw-bold" id="modalPopularesLabel">Todos los Productos</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div id="contenedor-modal-productos">
+          <!-- Los productos se insertan aquí -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Modal del Carrito -->
+<div class="modal fade" id="carritoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">
+          <i class="fa-solid fa-cart-shopping"></i> Mi Carrito
+          <span class="carrito-count-badge" id="carrito-count">0</span>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="carrito-body">
+        <div class="carrito-vacio" id="carrito-vacio">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <p>Tu carrito está vacío</p>
+          <button class="btn-seguir-comprando" data-bs-dismiss="modal">Seguir comprando</button>
+        </div>
+        <div class="carrito-lleno" id="carrito-lleno" style="display: none;">
+          <div class="carrito-items" id="carrito-items"></div>
+          <div class="carrito-resumen">
+            <div class="resumen-linea">
+              <span>Subtotal:</span>
+              <span id="subtotal">S/ 0.00</span>
+            </div>
+            
+            <div class="resumen-linea total">
+              <span>Total:</span>
+              <span id="total">S/ 0.00</span>
+            </div>
+            <button class="btn-proceder-pago" id="btn-pagar">
+              <i class="fa-solid fa-credit-card"></i> Continuar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de Checkout (Formulario de pago) -->
+<div class="modal fade" id="checkoutModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-md">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">
+          <i class="fa-solid fa-clipboard-list"></i> Finalizar Pedido
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="checkout-body">
+        <form id="checkout-form">
+          <!-- Nombre -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-user"></i> Nombre completo *</label>
+            <input type="text" id="checkout-nombre" class="form-control-checkout" placeholder="Ej: Luis Pérez" required>
+          </div>
+          
+          <!-- Celular -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-phone"></i> Celular *</label>
+            <input type="tel" id="checkout-celular" class="form-control-checkout" placeholder="Ej: 978563421" required>
+          </div>
+          
+          <!-- Método de pago -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-credit-card"></i> Método de pago *</label>
+            <select id="checkout-pago" class="form-control-checkout" required>
+              <option value="">Seleccione un método</option>
+              <option value="Yape">📱 Yape</option>
+              <option value="Plin">📱 Plin</option>
+              <option value="Transferencia">🏦 Transferencia bancaria</option>
+              <option value="Contra entrega">💰 Pago contra entrega</option>
+            </select>
+          </div>
+          
+          <!-- Comentario (opcional) -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-comment"></i> Comentario adicional</label>
+            <textarea id="checkout-comentario" class="form-control-checkout" rows="3" placeholder="Ej: Llamar al llegar, producto para regalo..."></textarea>
+          </div>
+          
+          <!-- Aviso de recojo en tienda -->
+          <div class="aviso-recojo">
+            <i class="fa-solid fa-store"></i>
+            <span>El recojo es en tienda - Av. Principal 123, Lima</span>
+          </div>
+          
+          <!-- Resumen del pedido -->
+          <div class="resumen-pedido" id="resumen-pedido">
+            <div class="resumen-header">
+              <i class="fa-solid fa-receipt"></i> Resumen del pedido
+            </div>
+            <div class="resumen-items" id="resumen-items"></div>
+            <div class="resumen-total">
+              <span>Total a pagar:</span>
+              <strong id="resumen-total-valor">S/ 0.00</strong>
+            </div>
+          </div>
+          
+          <!-- Botones -->
+          <div class="checkout-buttons">
+            <button type="button" class="btn-regresar" id="btn-regresar-carrito">
+              <i class="fa-solid fa-arrow-left"></i> Regresar
+            </button>
+            <button type="submit" class="btn-enviar-whatsapp" id="btn-enviar-pedido">
+              <i class="fa-brands fa-whatsapp"></i> Enviar pedido
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <!-- Línea divisoria superior (entre Sobre Nosotros y Footer) -->
+    <div class="separador-linea-container">
+      <div class="separador-linea"></div>
+    </div>
+    
+    <div class="footer-content">
+      <!-- Logo y descripción -->
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="img/detodito.png" alt="Logo" class="footer-logo-img">
+          
+        </div>
+        <p class="footer-descripcion">
+          Tu tienda de confianza con los mejores productos y precios inigualables.
+        </p>
+      </div>
+      
+      <!-- Horario -->
+      <div class="footer-col">
+        <h4 class="footer-col-titulo">Horario de Atención</h4>
+        <ul class="footer-horario">
+          <li><span>Lunes - Viernes:</span> 8:00 am - 8:00 pm</li>
+          <li><span>Sábados:</span> 9:00 am - 6:00 pm</li>
+          <li><span>Domingos:</span> 9:00 am - 2:00 pm</li>
+        </ul>
+      </div>
+      
+      <!-- Contacto -->
+      <div class="footer-col">
+        <h4 class="footer-col-titulo">Contacto</h4>
+        <ul class="footer-contacto">
+          <li><i class="fa-solid fa-location-dot"></i> Av. Principal 123, Lima - Perú</li>
+          <li><i class="fa-solid fa-phone"></i> +51 995 777 809</li>
+          <li><i class="fa-solid fa-envelope"></i> info@tuminimarket.com</li>
+        </ul>
+      </div>
+      
+      <!-- Redes Sociales -->
+      <div class="footer-col">
+        <h4 class="footer-col-titulo">Síguenos</h4>
+        <div class="footer-sociales">
+          <a href="#" class="social-link facebook" target="_blank" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+            <span>Facebook</span>
+          </a>
+          <a href="#" class="social-link instagram" target="_blank" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="#" class="social-link tiktok" target="_blank" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Línea divisoria inferior -->
+    <div class="separador-linea-container">
+      <div class="separador-linea"></div>
+    </div>
+    
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Detodito. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/script.js"></script>
+</body>
+</html>

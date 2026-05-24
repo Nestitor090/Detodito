@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos - Minimarket Detodito</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="stylesheet" href="/css/contacto.css">
+</head>
+<body>
+
+<nav class="navbar sticky-top custom-nav p-2">
+  <div class="container-fluid container-nav-wrapper">
+    
+    <div class="nav-main-row">
+      <button class="btn text-white border-0 p-1 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+        <i class="fa-solid fa-bars fs-3"></i>
+      </button>
+
+      <a class="navbar-brand m-0 p-0" href="#">
+        <a href="index.html"><img src="img/detodito.png" alt="Logo" class="brand-logo"></a>
+      </a>
+
+      <!-- Carrito MÓVIL mejorado -->
+      <a href="#carrito" class="cart-icon-link d-lg-none" id="cart-nav-link-mobile">
+        <div class="cart-icon-wrapper">
+          <i class="fa-solid fa-cart-shopping cart-icon"></i>
+          <span class="cart-badge" id="cart-badge-mobile">0</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Buscador -->
+    <form class="nav-search-form" id="form-busqueda">
+      <div class="search-wrapper">
+        <input class="form-control" type="search" placeholder="Buscar productos..." id="input-busqueda" autocomplete="off">
+        <button class="btn search-btn" type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <div class="search-results" id="search-results" style="display: none;">
+          <div class="search-results-header">
+            <span>SUGERENCIAS</span>
+          </div>
+          <div class="search-results-container"></div>
+          <div class="search-results-footer" id="search-results-footer" style="display: none;">
+            <a href="#" id="ver-todos-resultados">Ver todos los productos</a>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <!-- Carrito DESKTOP mejorado -->
+    <div class="d-none d-lg-flex align-items-center gap-3 ms-auto">
+      <a href="encuentranos.html" class="nav-pc-link">Encuéntranos</a>
+      <span class="nav-divider">|</span>
+      <a href="contactanos.html" class="nav-pc-link">Contáctanos</a>
+      <span class="nav-divider">|</span>
+      <a href="#carrito" class="cart-icon-link" id="cart-nav-link">
+        <div class="cart-icon-wrapper">
+          <i class="fa-solid fa-cart-shopping cart-icon"></i>
+          <span class="cart-badge" id="cart-badge-nav">0</span>
+        </div>
+        
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+  <!-- Offcanvas menú -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="menuLateral" style="width: 280px;">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title fw-bold text-uppercase">Menú</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+      <ul class="list-group list-group-flush custom-menu-list">
+        <li class="list-group-item">
+          <a href="encuentranos.html"><i class="fa-solid fa-location-dot me-3"></i>ENCUÉNTRANOS</a>
+          <i class="fa-solid fa-chevron-right arrow-icon"></i>
+        </li>
+        <li class="list-group-item">
+          <a href="contacto.html"><i class="fa-solid fa-envelope me-3"></i>CONTÁCTANOS</a>
+          <i class="fa-solid fa-chevron-right arrow-icon"></i>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sección Contáctanos -->
+  <section class="seccion-contacto">
+    <!-- Fondos decorativos -->
+    <div class="fondos-contacto">
+      <div class="circulo-contacto circulo-c1"></div>
+      <div class="circulo-contacto circulo-c2"></div>
+      <div class="circulo-contacto circulo-c3"></div>
+      <div class="circulo-contacto circulo-c4"></div>
+    </div>
+
+    <div class="container">
+      <div class="contacto-header">
+        <h2 class="contacto-titulo">Contáctanos</h2>
+        <p class="contacto-subtitulo">Estamos aquí para ayudarte</p>
+      </div>
+
+      <div class="contacto-content">
+        <!-- Información de contacto -->
+        <div class="contacto-info">
+          <div class="info-card">
+            <div class="info-icono">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <h3>Llámanos</h3>
+            <p>+51 995 777 809</p>
+            <small>Lun a Dom de 8am a 8pm</small>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icono">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h3>WhatsApp</h3>
+            <p>+51 995 777 809</p>
+            <small>Respuesta rápida</small>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icono">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <h3>Email</h3>
+            <p>info@detodito.com</p>
+            <small>ventas@detodito.com</small>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icono">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <h3>Horario</h3>
+            <p>Lun - Vie: 8am - 9pm</p>
+            <small>Sáb - Dom: 9am - 6pm</small>
+          </div>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <div class="contacto-formulario">
+          <div class="formulario-card">
+            <h3>Envíanos un mensaje</h3>
+            <form id="form-contacto">
+  <div class="form-group">
+    <input type="text" id="nombre" placeholder="Tu nombre" required>
+  </div>
+  <div class="form-group">
+    <input type="email" id="email" placeholder="Tu correo electrónico" required>
+  </div>
+  <div class="form-group">
+    <input type="tel" id="telefono" placeholder="Tu teléfono (opcional)">
+  </div>
+  <div class="form-group">
+    <select id="asunto">
+      <option value="">Selecciona un asunto</option>
+      <option value="consulta">📝 Consulta general</option>
+      <option value="pedido">🛒 Información de pedido</option>
+      <option value="reclamo">⭐ Reclamo o sugerencia</option>
+      <option value="mayorista">📦 Venta por mayor</option>
+      <option value="urgencia">🚨 Urgencia</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+  </div>
+  <button type="submit" class="btn-enviar">
+    <i class="fa-brands fa-whatsapp"></i>
+    Enviar por WhatsApp
+  </button>
+</form>
+          </div>
+        </div>
+
+       </section>
+
+
+<!-- Modal del Carrito -->
+<div class="modal fade" id="carritoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">
+          <i class="fa-solid fa-cart-shopping"></i> Mi Carrito
+          <span class="carrito-count-badge" id="carrito-count">0</span>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="carrito-body">
+        <div class="carrito-vacio" id="carrito-vacio">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <p>Tu carrito está vacío</p>
+          <button class="btn-seguir-comprando" data-bs-dismiss="modal">Seguir comprando</button>
+        </div>
+        <div class="carrito-lleno" id="carrito-lleno" style="display: none;">
+          <div class="carrito-items" id="carrito-items"></div>
+          <div class="carrito-resumen">
+            <div class="resumen-linea">
+              <span>Subtotal:</span>
+              <span id="subtotal">S/ 0.00</span>
+            </div>
+            
+            <div class="resumen-linea total">
+              <span>Total:</span>
+              <span id="total">S/ 0.00</span>
+            </div>
+            <button class="btn-proceder-pago" id="btn-pagar">
+              <i class="fa-solid fa-credit-card"></i> Continuar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de Checkout (Formulario de pago) -->
+<div class="modal fade" id="checkoutModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-md">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">
+          <i class="fa-solid fa-clipboard-list"></i> Finalizar Pedido
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="checkout-body">
+        <form id="checkout-form">
+          <!-- Nombre -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-user"></i> Nombre completo *</label>
+            <input type="text" id="checkout-nombre" class="form-control-checkout" placeholder="Ej: Luis Pérez" required>
+          </div>
+          
+          <!-- Celular -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-phone"></i> Celular *</label>
+            <input type="tel" id="checkout-celular" class="form-control-checkout" placeholder="Ej: 978563421" required>
+          </div>
+          
+          <!-- Método de pago -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-credit-card"></i> Método de pago *</label>
+            <select id="checkout-pago" class="form-control-checkout" required>
+              <option value="">Seleccione un método</option>
+              <option value="Yape">📱 Yape</option>
+              <option value="Plin">📱 Plin</option>
+              <option value="Transferencia">🏦 Transferencia bancaria</option>
+              <option value="Contra entrega">💰 Pago contra entrega</option>
+            </select>
+          </div>
+          
+          <!-- Comentario (opcional) -->
+          <div class="form-group-checkout">
+            <label><i class="fa-solid fa-comment"></i> Comentario adicional</label>
+            <textarea id="checkout-comentario" class="form-control-checkout" rows="3" placeholder="Ej: Llamar al llegar, producto para regalo..."></textarea>
+          </div>
+          
+          <!-- Aviso de recojo en tienda -->
+          <div class="aviso-recojo">
+            <i class="fa-solid fa-store"></i>
+            <span>El recojo es en tienda - Av. Principal 123, Lima</span>
+          </div>
+          
+          <!-- Resumen del pedido -->
+          <div class="resumen-pedido" id="resumen-pedido">
+            <div class="resumen-header">
+              <i class="fa-solid fa-receipt"></i> Resumen del pedido
+            </div>
+            <div class="resumen-items" id="resumen-items"></div>
+            <div class="resumen-total">
+              <span>Total a pagar:</span>
+              <strong id="resumen-total-valor">S/ 0.00</strong>
+            </div>
+          </div>
+          
+          <!-- Botones -->
+          <div class="checkout-buttons">
+            <button type="button" class="btn-regresar" id="btn-regresar-carrito">
+              <i class="fa-solid fa-arrow-left"></i> Regresar
+            </button>
+            <button type="submit" class="btn-enviar-whatsapp" id="btn-enviar-pedido">
+              <i class="fa-brands fa-whatsapp"></i> Enviar pedido
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="separador-linea-container">
+        <div class="separador-linea"></div>
+      </div>
+      
+      <div class="footer-content">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <img src="img/detodito.png" alt="Logo" class="footer-logo-img">
+          </div>
+          <p class="footer-descripcion">
+            Tu tienda de confianza con los mejores productos y precios inigualables.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-col-titulo">Horario de Atención</h4>
+          <ul class="footer-horario">
+            <li><span>Lunes - Viernes:</span> 8:00 am - 8:00 pm</li>
+            <li><span>Sábados:</span> 9:00 am - 6:00 pm</li>
+            <li><span>Domingos:</span> 9:00 am - 2:00 pm</li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-col-titulo">Contacto</h4>
+          <ul class="footer-contacto">
+            <li><i class="fa-solid fa-location-dot"></i> Mercado Cooperativo Ciudad de Dios, SJM</li>
+            <li><i class="fa-solid fa-phone"></i> +51 995 777 809</li>
+            <li><i class="fa-solid fa-envelope"></i> info@detodito.com</li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-col-titulo">Síguenos</h4>
+          <div class="footer-sociales">
+            <a href="#" class="social-link facebook"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+            <a href="#" class="social-link instagram"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+            <a href="#" class="social-link tiktok"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="separador-linea-container">
+        <div class="separador-linea"></div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Detodito. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/contacto.js"></script>
+  <script src="/js/script.js"></script>
+</body>
+</html>

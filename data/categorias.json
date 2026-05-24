@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Gaseosas",
+    "slug": "gaseosas",
+    "imagen": "gaseosas.png",
+    "descripcion": "Las mejores bebidas gaseosas",
+    "color": "#ff5500"
+  },
+  {
+    "id": 2,
+    "nombre": "Aguas",
+    "slug": "aguas",
+    "imagen": "aguas.png",
+    "descripcion": "Agua pura y saludable",
+    "color": "#2196F3"
+  },
+  {
+    "id": 3,
+    "nombre": "Abarrotes",
+    "slug": "abarrotes",
+    "imagen": "abarrotes.png",
+    "descripcion": "Productos de primera necesidad",
+    "color": "#4CAF50"
+  },
+  {
+    "id": 4,
+    "nombre": "Galletas",
+    "slug": "galletas",
+    "imagen": "galletas.png",
+    "descripcion": "Dulces y saladas",
+    "color": "#FF9800"
+  },
+  {
+    "id": 5,
+    "nombre": "Snacks",
+    "slug": "snacks",
+    "imagen": "snacks.png",
+    "descripcion": "Para tus antojos",
+    "color": "#9C27B0"
+  },
+  {
+    "id": 6,
+    "nombre": "Dulces",
+    "slug": "dulces",
+    "imagen": "dulces.png",
+    "descripcion": "Endulza tu vida",
+    "color": "#E91E63"
+  },
+  {
+    "id": 7,
+    "nombre": "Cereales",
+    "slug": "cereales",
+    "imagen": "cereales.png",
+    "descripcion": "Energía para tu día",
+    "color": "#FFC107"
+  },
+  {
+    "id": 8,
+    "nombre": "Cervezas",
+    "slug": "cervezas",
+    "imagen": "cervezas.png",
+    "descripcion": "Las mejores cervezas",
+    "color": "#795548"
+  },
+  {
+    "id": 9,
+    "nombre": "Panetones",
+    "slug": "panetones",
+    "imagen": "panetones.png",
+    "descripcion": "Tradición y sabor",
+    "color": "#8D6E63"
+  }
+]
