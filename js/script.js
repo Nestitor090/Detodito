@@ -1341,9 +1341,9 @@ async function generarMensajeWhatsApp() {
   }
   
   mensaje += `🙏 *Gracias por tu compra!*%0A`;
-  mensaje += `🏪 *Detodito – Minimarket de confianza*%0A`;
-  mensaje += `📍 *Dirección:* Calle Las Begoñitas 2647, Lince%0A`;
-  mensaje += `🔗 *Visítanos:* detodito.com`;
+  mensaje += `🏪 *Detodito –  Tu tienda de confianza*%0A`;
+  mensaje += `📍 *Dirección:* Mercado Ciudad de Dios*%0A`;
+  mensaje += `🔗 *Visítanos:* https://detodito-ten.vercel.app/index.html`;
   
   console.log('Mensaje generado correctamente. Total: S/', subtotal);
   console.log('Items en mensaje:', itemsDetalle);

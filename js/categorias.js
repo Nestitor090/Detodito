@@ -1141,10 +1141,10 @@ function generarMensajeWhatsApp() {
     mensaje += `%0A`;
   }
   
-  mensaje += `🙏 *Gracias por tu compra!*%0A`;
-  mensaje += `🏪 *Detodito – Minimarket de confianza*%0A`;
-  mensaje += `📍 *Dirección:* Calle Las Begoñitas 2647, Lince%0A`;
-  mensaje += `🔗 *Visítanos:* detodito.com`;
+   mensaje += `🙏 *Gracias por tu compra!*%0A`;
+  mensaje += `🏪 *Detodito –  Tu tienda de confianza*%0A`;
+  mensaje += `📍 *Dirección:* Mercado Ciudad de Dios*%0A`;
+  mensaje += `🔗 *Visítanos:* https://detodito-ten.vercel.app/index.html`;
   
   return mensaje;
 }
